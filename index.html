@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AN. portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">AN<span class="logo-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#Technical skill" class="nav-link">Technical skill</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-talk">Let's Talk <i class="fa-solid fa-paper-plane"></i></a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-container">
+      <!-- LEFT -->
+      <div class="hero-left fade-up">
+        <p class="hero-greeting">Hello, I'm </p>
+        <h1 class="hero-title">
+          Ashish  Nayak<br>
+          <span class="hero-gradient"></span>
+        </h1>
+        <p class="hero-desc"> A motivated and hardworking student seeking to begin a professional career in the IT industry. Eager to learn new technologies, work collaboratively in a team environment, and contribute to real-world software projects. Committed to continuous learning, skill development, and delivering my best efforts toward organizational growth and success.</p>
+        <div class="hero-buttons">
+          <a href="#work" class="btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="AshishnayakrResume.docx" class="btn-secondary">Download CV <i class="fa-solid fa-download"></i></a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/ashish-nayak-2814an91?utm_source=share_via&utm_content=profile&utm_medium=member_android" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/Ashishnayak814" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+           <a href="https://leetcode.com/u/Ashishnayak814/" target="_blank" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+         <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="hero-right fade-up delay-2">
+        <div class="hero-img-wrapper">
+          <div class="hero-glow-circle"></div>
+          <img src="WhatsApp Image 2026-06-05 at 8.32.16 PM.jpeg" alt="Developer Portrait" class="hero-portrait"/>
+        </div>
+        <div class="freelance-card">
+          <span class="status-dot"></span>
+          <div class="freelance-text">
+            <span class="freelance-title">Available </span>
+            <span class="freelance-sub">Let's work together</span>
+          </div>
+          <button class="freelance-btn" aria-label="Contact">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <!-- LEFT -->
+      <div class="about-left fade-up">
+        <span class="section-label">ABOUT ME</span>
+        <h2 class="about-heading">EDUCATION</h2>
+        <p class="about-desc">I am a Computer Science Engineering student with a strong academic background and a passion for software development, web technologies, and problem-solving. Throughout my academic journey, I have consistently focused on building technical skills and gaining practical experience  and continuous learning.</p>
+        <a href="#" class="btn-outline">More About Me <i class="fa-solid fa-arrow-right"></i></a>
+
+        <div class="pdf-grid">
+  <div class="pdf-box">
+    <h4>Class 10 Marksheet</h4>
+    <div class="pdf-actions">
+      <a href="class10.pdf" target="_blank">Open</a>
+      <a href="class10.pdf" download>Download</a>
+    </div>
+  </div>
+
+  <div class="pdf-box">
+    <h4>Class 12 Marksheet</h4>
+    <div class="pdf-actions">
+      <a href="class12.pdf" target="_blank">Open</a>
+      <a href="class12.pdf" download>Download</a>
+    </div>
+  </div>
+  <div class="pdf-box">
+    <h4>Semester Result</h4>
+    <div class="pdf-actions">
+      <a href="sem5.pdf" target="_blank">Open</a>
+      <a href="sem5.pdf" download>Download</a>
+    </div>
+  </div>
+</div>
+
+      </div>
+
+      <!-- RIGHT: 2x2 Cards -->
+      <div class="about-right fade-up delay-1">
+        <div class="services-grid">
+          <div class="service-card">
+            <span class="card-num">01</span>
+            <h3 class="card-title">B.Tech – Computer Science & Engineering</h3>
+            <h4 class="card-desc">Medi-Caps University, Indore</h4>
+             <p> Duration: 2023 – 2027</p>
+              <p>Expected Graduation: June 2027</p>
+              <p>CGPA: 8.42 / 10 (Till 3rd Year).</p>
+            <i class="fa-solid fa-pen-ruler card-icon"></i>
+          </div>
+          <div class="service-card">
+            <span class="card-num">02</span>
+            <h3 class="card-title">Higher Secondary Education (Class XII)</h3>
+            <p class="card-desc">Kalidas Convent H. S. School, Akodia</p>
+            <p>Board: M.P. Board</p>
+            <p>Year: 2023</p>
+            <p>Percentage: 83.2%</p>
+            <i class="fa-solid fa-code card-icon"></i>
+          </div>
+          <div class="service-card">
+            <span class="card-num">03</span>
+            <h3 class="card-title">Secondary Education (Class X)</h3>
+            <p class="card-desc">Kalidas Convent H. S. School, Akodia</p>
+            <p>Board: M.P. Board</p>
+            <p>Year: 2021</p>
+            <p>Percentage: 77%</p>
+            <i class="fa-solid fa-mobile-screen card-icon"></i>
+          </div>
+          <div class="service-card">
+            <span class="card-num">04</span>
+            <h3 class="card-title">Academic Achievements</h3>
+            <p class="card-desc">Current CGPA: 8.42 / 10</p>
+            <p class="card-desc">Strong foundation in Computer Science fundamentals</p>
+            <p class="card-desc">Active participation in technical learning and projects.</p>
+            <i class="fa-regular fa-lightbulb card-icon"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ========== ACADEMIC PERFORMANCE ========== -->
+<section class="academic">
+
+  <div class="academic-header">
+    <h2>ACADEMIC PERFORMANCE</h2>
+    <p>Semester wise SGPA & Overall CGPA</p>
+  </div>
+
+  <div class="academic-container">
+
+    <!-- LEFT GRID -->
+    <div class="sem-grid">
+
+      <div class="sem-card">
+        <h4>Semester 1</h4>
+        <p>SGPA</p>
+        <h3>7.9</h3>
+
+        <div class="progress">
+          <div class="fill" data-val="81"></div>
+        </div>
+        <span>7.9 / 10</span>
+      </div>
+
+      <div class="sem-card">
+        <h4>Semester 2</h4>
+        <p>SGPA</p>
+        <h3>7.0</h3>
+
+        <div class="progress">
+          <div class="fill" data-val="83"></div>
+        </div>
+        <span>7.0 / 10</span>
+      </div>
+
+      <div class="sem-card">
+        <h4>Semester 3</h4>
+        <p>SGPA</p>
+        <h3>8.0</h3>
+
+        <div class="progress">
+          <div class="fill" data-val="80"></div>
+        </div>
+        <span>8.0 / 10</span>
+      </div>
+
+      <div class="sem-card">
+        <h4>Semester 4</h4>
+        <p>SGPA</p>
+        <h3>8.46</h3>
+
+        <div class="progress">
+          <div class="fill" data-val="82"></div>
+        </div>
+        <span>8.46/ 10</span>
+      </div>
+
+      <div class="sem-card">
+        <h4>Semester 5</h4>
+        <p>SGPA</p>
+        <h3>8.8</h3>
+
+        <div class="progress">
+          <div class="fill" data-val="84"></div>
+        </div>
+        <span>8.8/ 10</span>
+      </div>
+
+      <div class="sem-card">
+        <h4>Semester 6</h4>
+        <p>SGPA</p>
+        <h3>9.19</h3>
+
+        <div class="progress">
+          <div class="fill" data-val="83"></div>
+        </div>
+        <span>9.19 / 10</span>
+      </div>
+      
+      <div class="sem-card">
+        <h4>Semester 7</h4>
+        <p>SGPA</p>
+        <h3>loding...</h3>
+
+        <div class="progress">
+          <div class="fill" data-val="83"></div>
+        </div>
+        <span>loading... / 10</span>
+      </div>
+      
+      <div class="sem-card">
+        <h4>Semester 8</h4>
+        <p>SGPA</p>
+        <h3>loding...</h3>
+
+        <div class="progress">
+          <div class="fill" data-val="83"></div>
+        </div>
+        <span>loding../ 10</span>
+      </div>
+
+    </div>
+
+    <!-- RIGHT CGPA CARD -->
+    <div class="cgpa-card">
+
+      <div class="cgpa-title">
+        <span>🏆</span>
+        <h3>Overall CGPA</h3>
+        <p></p>
+        <p></p>
+      </div>
+
+      <div class="circle">
+        <div class="inner">
+          <h2>8.42</h2>
+          <p>/ 10</p>
+        </div>
+      </div>
+
+      <div class="badge">Excellent</div>
+
+      <p class="note">Consistent | Dedicated | Focused</p>
+    </div>
+
+  </div>
+
+</section>
+ <!--===============certificate===================-->
+<section class="certificates" id="certificates">
+
+  <div class="section-container">
+
+    <div class="section-header">
+      <span class="section-label">CERTIFICATES</span>
+      <h2 class="section-heading">My Certificates</h2>
+      <p class="section-desc">
+        Here are some certifications that validate my skills and learning journey.
+      </p>
+    </div>
+
+    <div class="certificate-grid">
+
+      <!-- CARD 1 -->
+      <div class="certificate-card">
+        <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Advanced DSA</h3>
+        <p>Data Structures & Algorithms | Board Infinity (2026)</p>
+        <div class="cert-actions">
+          
+          <a href="DSA.pdf" >Open</a>
+
+          <a href="C:\Users\Dell\Downloads\files (1)\DSA.pdf" download>Download</a>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="certificate-card">
+        <div class="cert-icon"><i class="fa-brands fa-python"></i></div>
+        <h3>Python Certificate</h3>
+        <p>IIT Bombay Collaboration Training Program</p>
+        <div class="cert-actions">
+          <a href="python.pdf.pdf">Open</a>
+          <a href="python.pdf.pdf" download>Download</a>
+        </div>
+      </div>
+      
+      <!-- CARD 3 -->
+      <div class="certificate-card">
+        <div class="cert-icon"><i class="fa-solid fa-robot"></i></div>
+        <h3>Generative AI</h3>
+        <p>Infosys Springboard Certification (2024)</p>
+        <div class="cert-actions">
+          <a href="infosys.pdf">Open</a>
+          <a href="infosys.pdf" download>Download</a>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="certificate-card">
+        <div class="cert-icon"><i class="fa-solid fa-layer-group"></i></div>
+        <h3>Array Mastery</h3>
+        <p>DevTown Certification (2025)</p>
+        <div class="cert-actions">
+          <a href="array.pdf">Open</a>
+          <a href="array.pdf" download>Download</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="projects" id="work">
+    <div class="section-container">
+      <div class="projects-header fade-up">
+        <div>
+          <span class="section-label">MY WORK</span>
+          <h2 class="section-heading">Featured Projects</h2>
+        </div>
+        <a href="#" class="view-all-btn">View All Projects <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="projects-grid fade-up delay-1">
+       
+        <!-- Card 2 -->
+         <!-- Project Card -->
+      <div class="project-card">
+          <div class="project-img-wrap">
+             <img src="Screenshot 2026-04-09 094924.png" alt="Smart Health Emergency Prediction System">
+             <div class="project-overlay"></div>
+            </div>
+
+          <div class="project-info">
+          <h3 class="project-title">Smart Health Emergency Prediction System</h3>
+
+          <div class="project-tags">
+            <span class="tag purple">Python</span>
+            <span class="tag purple">Machine Learning</span>
+           <span class="tag purple">FastAPI</span>
+          </div>
+
+         <p class="project-desc">
+           AI-powered healthcare monitoring system that analyzes Heart Rate,
+            SpO₂, and Blood Pressure data in real time to predict medical
+           emergencies and automatically send alerts to emergency contacts.
+           </p>
+
+       <a href="https://ashishnayak814.github.io/smart_health_emergency_predictions_system-/"class="project-arrow" target="_blank">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+      </div>
+     </div>
+
+      <!-- Card 3 -->
+      <!-- Project Card -->
+<div class="project-card">
+  <div class="project-img-wrap">
+    <img src="Screenshot 2026-06-06 011104.png" alt="Personal Portfolio Website">
+    <div class="project-overlay"></div>
+  </div>
+
+  <div class="project-info">
+    <h3 class="project-title">Personal Portfolio Website</h3>
+
+    <div class="project-tags">
+      <span class="tag purple">HTML</span>
+      <span class="tag blue">CSS</span>
+      <span class="tag purple">JavaScript</span>
+    </div>
+    <p>A professional portfolio website built to highlight my technical skills, projects, education, and achievements through a modern and responsive design.</p>
+    <a href="https://your-portfolio-link.com"
+       class="project-arrow"
+       target="_blank">
+      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
+  </div>
+</div>
+<!-- Card 3 -->
+       <!-- Project Card -->
+<div class="project-card">
+  <div class="project-img-wrap">
+    <img src="Screenshot 2026-06-05 172107.png" alt="Personal Portfolio Website">
+    <div class="project-overlay"></div>
+  </div>
+
+  <div class="project-info">
+    <h3 class="project-title">Personal Portfolio Website</h3>
+
+    <div class="project-tags">
+      <span class="tag purple">HTML</span>
+      <span class="tag blue">CSS</span>
+      <span class="tag purple">JavaScript</span>
+    </div>
+    <p>A professional portfolio website built to highlight my technical skills, projects, education, and achievements through a modern and responsive design.</p>
+    <a href="https://your-portfolio-link.com"
+       class="project-arrow"
+       target="_blank">
+      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
+  </div>
+</div>
+  </section>
+
+  <!-- ========== Technical kill ========== -->
+  <section class="skills-section" id="Technical skill">
+  <div class="section-container">
+
+    <div class="section-header fade-up">
+      <h1><span class="section-title">TECHNICAL SKILLS</span></h1>
+      <h2 class="section-subtitle">Building Strong Technical Expertise</h2>
+      <p class="section-description">
+        Continuously developing programming, web development, database management,
+        and software engineering skills through academic learning and real-world projects.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card fade-up">
+        <span class="skill-number">01</span>
+        <h3>Programming Languages</h3>
+        <p>C, C++, Python</p>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-number">02</span>
+        <h3>Web Technologies</h3>
+        <p>HTML5, CSS3, JavaScript</p>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-number">03</span>
+        <h3>Database & Concepts</h3>
+        <p>MySQL, MongoDB, OOP, DBMS, OS, DSA, Computer Networks</p>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-number">04</span>
+        <h3>Tools & Soft Skills</h3>
+        <p>
+          Git, GitHub, VS Code, Problem Solving,
+          Team Collaboration, Communication,
+          Time Management
+        </p>
+      </div>
+
+    </div>
+
+    <!-- ===== SKILL PROGRESS BARS ===== -->
+    <div class="skill-bars-wrapper fade-up">
+      <h2 class="skill-bars-heading">Proficiency Level</h2>
+
+      <div class="skill-bars-grid">
+
+        <!-- LEFT COLUMN -->
+         
+        <div class="skill-bars-col">
+           <div class="skill-bar-item">
+            <div class="skill-bar-top">
+              <span class="skill-bar-name"><i class="fa-brands fa-python"></i>AI/ML</span>
+              <span class="skill-bar-pct">80%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-top">
+              <span class="skill-bar-name"><i class="fa-brands fa-html5"></i> HTML5</span>
+              <span class="skill-bar-pct">90%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-top">
+              <span class="skill-bar-name"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+              <span class="skill-bar-pct">85%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-top">
+              <span class="skill-bar-name"><i class="fa-brands fa-js"></i> JavaScript</span>
+              <span class="skill-bar-pct">72%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="72"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-top">
+              <span class="skill-bar-name"><i class="fa-brands fa-python"></i> Python</span>
+              <span class="skill-bar-pct">80%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="skill-bars-col">
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-top">
+              <span class="skill-bar-name"><i class="fa-solid fa-c"></i> C / C++</span>
+              <span class="skill-bar-pct">78%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="78"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-top">
+              <span class="skill-bar-name"><i class="fa-solid fa-database"></i> MySQL</span>
+              <span class="skill-bar-pct">70%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="70"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-top">
+              <span class="skill-bar-name"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+              <span class="skill-bar-pct">75%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="75"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-item">
+            <div class="skill-bar-top">
+              <span class="skill-bar-name"><i class="fa-solid fa-bolt"></i> FastAPI / ML</span>
+              <span class="skill-bar-pct">65%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="65"></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+    <!-- ===== END SKILL PROGRESS BARS ===== -->
+
+  </div>
+</section>
+
+  <!-- ========== CONTACT ========== -->
+
+<section class="contact" id="contact">
+  <div class="section-container">
+     <h1><span class="section-title">Contact</span></h1>
+
+    <div class="contact-wrapper">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-card left-card fade-up">
+        <h3>Let’s Connect</h3>
+        <p>
+          I am currently available for freelance work, full-time roles, or collaborations.
+          Let’s bring your ideas to life!
+        </p>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <span>Email</span>
+            <p>ashishnayak2814@gmail.com</p>
+          </div>
+        </div>
+
+         <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <span>Email</span>
+            <p>www.ashishnayak814@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <span>Phone</span>
+            <p>+91 9131062814</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <span>Location</span>
+            <p>Indore, Madhya Pradesh</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+       <div class="contact-card right-card fade-up">
+
+  <form id="contact-form">
+
+    <div class="input-row">
+      <input
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        required
+      >
+
+      <input
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        required
+      >
+    </div>
+
+    <input
+      type="text"
+      name="subject"
+      placeholder="Subject"
+      required
+    >
+
+    <textarea
+      name="message"
+      rows="6"
+      placeholder="Your Message"
+      required
+    ></textarea>
+
+    <button type="submit" class="btn-primary large">
+      Send Message
+      <i class="fa-solid fa-paper-plane"></i>
+    </button>
+
+  </form>
+
+</div>
+
+    </div>
+
+  </div>
+</section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="logo">AN<span class="logo-dot">.</span></span>
+      <p class="footer-copy">© 2024 AN. All rights reserved.</p>
+      <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/ashish-nayak-2814an91?utm_source=share_via&utm_content=profile&utm_medium=member_android" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/Ashishnayak814" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+           <a href="https://leetcode.com/u/Ashishnayak814/" target="_blank" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+         <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      
+    </div>
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
